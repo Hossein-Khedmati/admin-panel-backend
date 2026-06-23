@@ -1,0 +1,128 @@
+[
+  {
+    "id": "c839732b-f29b-4c16-a93b-7efd6e731593",
+    "name": "کیبورد مکانیکی RGB ریزر",
+    "price": 2850000,
+    "quantity": 45,
+    "stock": 12
+  },
+  {
+    "id": "3ea8f037-1cd8-4b7c-9d96-0a8e831c7efb",
+    "name": "ماوس گیمینگ لاجیتک G502",
+    "price": 1950000,
+    "quantity": 28,
+    "stock": 8
+  },
+  {
+    "id": "e1a4352e-b58d-44f1-83fd-7145b8603c0a",
+    "name": "مانیتور 27 اینچ 4K سامسونگ",
+    "price": 13200000,
+    "quantity": 8,
+    "stock": 3
+  },
+  {
+    "id": "c32d5a1e-84e1-4537-81d4-a4878fa28cf9",
+    "name": "هدفون بی‌سیم سونی WH-1000XM5",
+    "price": 8200000,
+    "quantity": 18,
+    "stock": 6
+  },
+  {
+    "id": "74cf53a7-566c-4522-8afb-470ebb80ed57",
+    "name": "هارد اکسترنال 1 ترابایت وسترن دیجیتال",
+    "price": 3450000,
+    "quantity": 22,
+    "stock": 10
+  },
+  {
+    "id": "d01b0dd6-5fa2-405a-989a-bf95ed5d8dc3",
+    "name": "لپ‌تاپ گیمینگ Asus ROG Strix G16",
+    "price": 49500000,
+    "quantity": 4,
+    "stock": 1
+  },
+  {
+    "id": "5cd0dd74-c459-454f-a8cd-9c145110ed4a",
+    "name": "لپ‌تاپ اولترابوک ایسوس Zenbook 14",
+    "price": 38500000,
+    "quantity": 6,
+    "stock": 2
+  },
+  {
+    "id": "a586d341-5707-4c0a-9e39-7e898868f3c8",
+    "name": "تبلت گرافیکی واکوم Intuos Pro",
+    "price": 9200000,
+    "quantity": 12,
+    "stock": 5
+  },
+  {
+    "id": "8fe8347f-48ee-470c-b709-8a2c70bdcdf7",
+    "name": "دوربین مداربسته داهوا 4MP",
+    "price": 5600000,
+    "quantity": 15,
+    "stock": 7
+  },
+  {
+    "id": "e3271d5f-937e-459a-b3d6-49e8cc9060ae",
+    "name": "پاور بانک 20000mAh انکر",
+    "price": 2300000,
+    "quantity": 35,
+    "stock": 20
+  },
+  {
+    "id": "7f976f4c-bc04-4075-9a00-6fecec62e20b",
+    "name": "اسپیکر بلوتوثی جی‌بی‌ال Flip 6",
+    "price": 4200000,
+    "quantity": 14,
+    "stock": 4
+  },
+  {
+    "id": "e961e14c-a42b-4cc4-afb4-020e2f9093c5",
+    "name": "میکروفون یو‌اسبی رز",
+    "price": 3100000,
+    "quantity": 9,
+    "stock": 3
+  },
+  {
+    "id": "513e6c4e-435d-4dfc-a147-6732eae59d96",
+    "name": "کارت گرافیک انویدیا RTX 4070",
+    "price": 42000000,
+    "quantity": 3,
+    "stock": 0
+  },
+  {
+    "id": "08ce2880-8c82-40e7-9ebf-56829b4f5c77",
+    "name": "مادربرد ایسوس ROG Z790",
+    "price": 18500000,
+    "quantity": 7,
+    "stock": 4
+  },
+  {
+    "id": "c7ee1caf-916b-4705-ab4e-debfd5e1e592",
+    "name": "رم 32 گیگابایت کورسیار DDR5",
+    "price": 9800000,
+    "quantity": 20,
+    "stock": 11
+  },
+  {
+    "id": "c25ea2cf-5d8d-4c94-84fb-983693c31b46",
+    "name": "کیس کامپیوتر گرین",
+    "price": 4200000,
+    "quantity": 16,
+    "stock": 8
+  },
+  {
+    "id": "d74d6657-878e-49e1-b9a3-a46ea94378f3",
+    "name": "دوره آموزش طراحی وب (HTML & CSS & JavaScript)",
+    "price": 1250000,
+    "quantity": 50,
+    "stock": 35
+  },
+  {
+    "id": "351a4671-a627-410d-8590-0a5b38f5597e",
+    "name": "دوره آموزش جاوااسکریپت پیشرفته",
+    "price": 1850000,
+    "quantity": 40,
+    "stock": 28
+  }
+]
